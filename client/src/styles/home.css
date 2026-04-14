@@ -1,0 +1,260 @@
+/* -------------- GLOBAL -------------- */
+.home-page {
+  padding-top: 90px;
+  font-family: "Poppins", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* -------------- HERO SECTION -------------- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 70px;
+  background: #eef7ff;
+  border-radius: 20px;
+  margin: 30px;
+  gap: 35px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+}
+
+.hero-left {
+  max-width: 480px;
+}
+
+.hero-left h1 {
+  font-size: 36px;
+  color: #2c73d2;
+  margin-bottom: 12px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.hero-left p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.btn-primary {
+  background: #2c73d2;
+  color: #fff;
+  border: none;
+  padding: 11px 24px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background: #2259a8;
+}
+
+.btn-outline {
+  background: white;
+  border: 2px solid #2c73d2;
+  color: #2c73d2;
+  padding: 11px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-outline:hover {
+  background: #2c73d2;
+  color: white;
+}
+
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 380px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* -------------- SERVICES SECTION -------------- */
+.services {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.services h2 {
+  font-size: 28px;
+  color: #2c73d2;
+  margin-bottom: 35px;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 250px;
+  padding: 22px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card img {
+  width: 90px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 12px 0;
+}
+
+.card p {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* -------------- WHY US -------------- */
+.why-us {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.why-us h2{
+  font-size:26px;
+  margin-bottom:25px;
+}
+
+.why-list {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.why-box {
+  background: #eef7ff;
+  color: #2c73d2;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size:14px;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* -------------- STATS -------------- */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 55px 20px;
+}
+
+.stat-box {
+  text-align: center;
+}
+
+.stat-box h3 {
+  font-size: 34px;
+  color: #2c73d2;
+}
+
+.stat-box p {
+  font-size: 15px;
+  color: #333;
+}
+
+/* -------------- CTA SECTION -------------- */
+.cta {
+  background: #2c73d2;
+  color: white;
+  text-align: center;
+  padding: 20px 20px;
+  border-radius: 16px;
+  margin: 40px 20px;
+}
+
+.cta h2{
+  font-size:28px;
+}
+
+.cta p{
+  font-size:14px;
+}
+
+.cta-btn {
+  margin-top: 18px;
+  padding: 12px 28px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+/* -------------- RESPONSIVE -------------- */
+@media (max-width: 900px) {
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 25px;
+  }
+
+  .hero-left {
+    max-width: 100%;
+  }
+
+  .hero-right img {
+    width: 260px;
+    margin-top: 20px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .service-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap:25px;
+  }
+}
+
+/* Adding Myself */
+.cards-text{
+  text-decoration: none;
+  color: inherit;
+}

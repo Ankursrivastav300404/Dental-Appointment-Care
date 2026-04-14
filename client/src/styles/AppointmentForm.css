@@ -1,0 +1,214 @@
+/* -------- MAIN CONTAINER -------- */
+
+.appointment-container{
+  padding:120px 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  font-family:"Poppins", sans-serif;
+}
+
+
+/* -------- CLINIC INFO SECTION -------- */
+
+.clinic-info{
+  text-align:center;
+  max-width:650px;
+  background:#eef7ff;
+  padding:45px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.clinic-info h1{
+  font-size:32px;
+  color:#2c73d2;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  font-size:15px;
+  color:#444;
+  margin-bottom:20px;
+}
+
+.clinic-details{
+  margin-bottom:25px;
+}
+
+.clinic-details p{
+  font-size:15px;
+  margin:6px 0;
+  color:#333;
+}
+
+
+/* -------- BOOK BUTTON -------- */
+
+.open-form-btn{
+  background:#2c73d2;
+  color:white;
+  border:none;
+  padding:12px 26px;
+  font-size:15px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.open-form-btn:hover{
+  background:#1d57a5;
+}
+
+
+/* -------- POPUP OVERLAY -------- */
+
+.popup-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  backdrop-filter:blur(4px);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  overflow-y:auto;
+  padding:140px 20px 40px;
+
+  z-index:9999;
+}
+
+
+/* -------- POPUP FORM -------- */
+
+.appointment-popup{
+  width:90%;
+  max-width:500px;
+  background:white;
+  padding:35px;
+  border-radius:16px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+  position:relative;
+
+  animation:popupAnimation 0.3s ease;
+}
+
+
+/* POPUP ANIMATION */
+
+@keyframes popupAnimation{
+
+  0%{
+    transform:scale(0.85);
+    opacity:0;
+  }
+
+  100%{
+    transform:scale(1);
+    opacity:1;
+  }
+
+}
+
+
+/* CLOSE BUTTON */
+
+.close-btn{
+  position:absolute;
+  top:12px;
+  right:15px;
+  background:none;
+  border:none;
+  font-size:18px;
+  cursor:pointer;
+}
+
+
+/* -------- FORM -------- */
+
+.appointment-form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin-top:15px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea{
+  padding:11px;
+  border:1px solid #ccc;
+  border-radius:8px;
+  font-size:13px;
+}
+
+.appointment-form textarea{
+  resize:none;
+}
+
+
+/* SUBMIT BUTTON */
+
+.submit-btn{
+  margin-top:8px;
+  padding:12px;
+  border:none;
+  background:#2c73d2;
+  color:white;
+  font-size:15px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.submit-btn:hover{
+  background:#1d57a5;
+}
+
+
+/* -------- RESPONSIVE DESIGN -------- */
+
+@media (max-width:768px){
+
+  .clinic-info{
+    padding:35px 25px;
+  }
+
+  .clinic-info h1{
+    font-size:28px;
+  }
+
+  .appointment-popup{
+  width:100%;
+  max-width:500px;
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+  position:relative;
+
+  margin:auto;
+
+  animation:popupAnimation 0.15s ease;
+}
+
+}
+
+
+@media (max-width:480px){
+
+  .clinic-info h1{
+    font-size:24px;
+  }
+
+  .subtitle{
+    font-size:14px;
+  }
+
+  .open-form-btn{
+    width:100%;
+  }
+
+}

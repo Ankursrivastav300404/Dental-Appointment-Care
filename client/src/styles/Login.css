@@ -1,0 +1,179 @@
+/* ---------- MAIN CONTAINER ---------- */
+
+.auth-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#2c73d2,#5aa9e6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ---------- AUTH BOX ---------- */
+
+.auth-box {
+  width: 360px;
+  background: #ffffff;
+  padding: 32px 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+
+  animation-duration: .6s;
+  animation-timing-function: ease;
+}
+
+/* Animations */
+
+.slide-down { animation-name: slideDown; }
+.slide-up { animation-name: slideUp; }
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity:0;
+  }
+  to {
+    transform: translateY(0);
+    opacity:1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity:0;
+  }
+  to {
+    transform: translateY(0);
+    opacity:1;
+  }
+}
+
+/* ---------- HEADING ---------- */
+
+.auth-box h2 {
+  text-align:center;
+  font-size:24px;
+  color:#2c73d2;
+  margin-bottom:6px;
+}
+
+.subtitle{
+  text-align:center;
+  font-size:14px;
+  color:#666;
+  margin-bottom:18px;
+}
+
+/* ---------- INPUT BOX ---------- */
+
+.input-box{
+  position:relative;
+  margin:16px 0;
+}
+
+.input-box input{
+  width:100%;
+  padding:11px 10px;
+  font-size:14px;
+  border:1.5px solid #ddd;
+  border-radius:6px;
+  outline:none;
+  transition:0.25s;
+}
+
+.input-box input:focus{
+  border-color:#2c73d2;
+  box-shadow:0 0 0 2px rgba(44,115,210,0.08);
+}
+
+/* floating label */
+
+.input-box label{
+  position:absolute;
+  left:10px;
+  top:10px;
+  font-size:13px;
+  color:#777;
+  pointer-events:none;
+  transition:0.25s;
+}
+
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown) + label{
+  top:-8px;
+  left:8px;
+  background:white;
+  padding:0 5px;
+  font-size:11px;
+  color:#2c73d2;
+}
+
+/* ---------- BUTTON ---------- */
+
+.auth-btn{
+  width:100%;
+  padding:10px;
+  font-size:15px;
+  background:#2c73d2;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  margin-top:8px;
+  transition:0.25s;
+}
+
+.auth-btn:hover{
+  background:#1f5aa7;
+  transform:translateY(-1px);
+}
+
+/* ---------- ERROR MESSAGE ---------- */
+
+.error-text{
+  font-size:13px;
+  color:#ff4d4f;
+  text-align:center;
+  margin-bottom:10px;
+}
+
+/* ---------- BOTTOM TEXT ---------- */
+
+.redirect-text{
+  text-align:center;
+  margin-top:14px;
+  font-size:13px;
+  color:#555;
+}
+
+.redirect-text a{
+  color:#2c73d2;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.redirect-text a:hover{
+  text-decoration:underline;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width:480px){
+
+.auth-box{
+width:100%;
+padding:26px 22px;
+}
+
+.auth-box h2{
+font-size:22px;
+}
+
+.subtitle{
+font-size:13px;
+}
+
+}

@@ -1,0 +1,339 @@
+/* ---------- GLOBAL ---------- */
+
+.contact-page{
+width:100%;
+font-family:"Poppins",sans-serif;
+padding-top:90px;
+background:#f7f9fc;
+color:#333;
+}
+
+
+/* ---------- HERO SECTION ---------- */
+
+.contact-hero{
+text-align:center;
+padding:70px 20px;
+background:#eef5ff;
+}
+
+.contact-hero h1{
+font-size:32px;
+color:#2c73d2;
+font-weight:600;
+margin-bottom:8px;
+}
+
+.contact-hero p{
+font-size:15px;
+color:#555;
+}
+
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.contact-container{
+
+max-width:1100px;
+margin:auto;
+
+display:grid;
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+padding:50px 20px;
+align-items:start;
+
+}
+
+
+/* ---------- CONTACT INFO ---------- */
+
+.contact-info{
+max-width:420px;
+}
+
+.contact-info h2{
+color:#2c73d2;
+margin-bottom:20px;
+font-size:22px;
+}
+
+
+/* CONTACT ICON CARDS */
+
+.contact-cards{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-card{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+background:white;
+padding:14px 16px;
+
+border-radius:10px;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+
+transition:0.25s;
+
+}
+
+.contact-card:hover{
+transform:translateY(-3px);
+}
+
+.contact-card span{
+font-size:22px;
+}
+
+.contact-card h4{
+font-size:14px;
+margin:0;
+color:#2c73d2;
+}
+
+.contact-card p{
+font-size:13px;
+margin:2px 0 0;
+color:#555;
+}
+
+
+/* ---------- CONTACT FORM ---------- */
+
+.contact-form{
+
+width:100%;
+max-width:420px;
+
+background:white;
+padding:30px;
+
+border-radius:12px;
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
+
+}
+
+.contact-form h2{
+font-size:22px;
+margin-bottom:18px;
+color:#2c73d2;
+}
+
+
+/* ---------- INPUT FIELDS ---------- */
+
+.input-field{
+position:relative;
+margin-bottom:18px;
+}
+
+.input-field input,
+.input-field textarea{
+
+width:100%;
+padding:11px 12px;
+
+border:1px solid #ddd;
+border-radius:6px;
+
+font-size:14px;
+outline:none;
+
+transition:0.25s;
+
+}
+
+.input-field input:focus,
+.input-field textarea:focus{
+border-color:#2c73d2;
+box-shadow:0 0 0 2px rgba(44,115,210,0.08);
+}
+
+
+/* floating labels */
+
+.input-field label{
+
+position:absolute;
+left:12px;
+top:11px;
+
+font-size:13px;
+color:#777;
+
+pointer-events:none;
+
+transition:0.25s;
+
+background:white;
+
+}
+
+.input-field input:focus + label,
+.input-field textarea:focus + label,
+.input-field input:not(:placeholder-shown) + label{
+
+top:-8px;
+left:8px;
+
+font-size:11px;
+color:#2c73d2;
+
+padding:0 5px;
+
+}
+
+
+/* ---------- BUTTON ---------- */
+
+.contact-form button{
+
+width:100%;
+padding:11px;
+
+background:#2c73d2;
+color:white;
+
+border:none;
+border-radius:6px;
+
+font-size:14px;
+font-weight:600;
+
+cursor:pointer;
+
+transition:0.25s;
+
+}
+
+.contact-form button:hover{
+background:#1f5aa7;
+}
+
+
+/* ---------- MAP CARD ---------- */
+
+.map-card{
+
+max-width:1100px;
+margin:40px auto;
+
+border-radius:12px;
+overflow:hidden;
+
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
+
+}
+
+.map-card iframe{
+width:100%;
+height:320px;
+border:none;
+}
+
+
+/* ---------- WHATSAPP BUTTON ---------- */
+
+.whatsapp-btn{
+
+position:fixed;
+
+bottom:25px;
+right:25px;
+
+width:55px;
+height:55px;
+
+background:#25D366;
+color:white;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:26px;
+
+border-radius:50%;
+
+box-shadow:0 6px 20px rgba(0,0,0,0.25);
+
+text-decoration:none;
+
+transition:0.25s;
+
+z-index:1000;
+
+}
+
+.whatsapp-btn:hover{
+transform:scale(1.1);
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width:900px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+text-align:center;
+
+}
+
+.contact-info{
+margin:auto;
+}
+
+.contact-form{
+margin:auto;
+}
+
+.contact-card{
+justify-content:center;
+}
+
+}
+
+
+@media (max-width:600px){
+
+.contact-hero{
+padding:60px 15px;
+}
+
+.contact-hero h1{
+font-size:26px;
+}
+
+.contact-container{
+padding:30px 15px;
+gap:25px;
+}
+
+}
+
+
+@media (max-width:420px){
+
+.contact-hero h1{
+font-size:22px;
+}
+
+.contact-form{
+padding:22px;
+}
+
+.map-card iframe{
+height:250px;
+}
+
+}

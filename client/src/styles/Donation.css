@@ -1,0 +1,195 @@
+/* ---------- GLOBAL ---------- */
+
+.donation-page{
+  font-family:"Poppins",sans-serif;
+  padding-top:90px;
+  background:#f5f9ff;
+}
+
+
+/* ---------- HERO ---------- */
+
+.donation-hero{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(135deg,#2c73d2,#5aa9e6);
+  color:white;
+}
+
+.donation-hero h1{
+  font-size:28px;
+}
+
+.donation-hero p{
+  font-size:14px;
+}
+
+
+/* ---------- PAYMENT ---------- */
+
+.payment-section{
+  padding:40px 20px;
+  text-align:center;
+}
+
+.payment-section h2{
+  font-size:22px;
+  color:#2c73d2;
+}
+
+.payment-section p{
+  font-size:14px;
+}
+
+
+/* CARDS */
+
+.donation-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:15px;
+  margin-top:25px;
+}
+
+.donation-card{
+  background:white;
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  transition:0.25s;
+}
+
+.donation-card:hover{
+  transform:translateY(-5px);
+}
+
+.donation-card h3{
+  font-size:18px;
+  color:#2c73d2;
+}
+
+.donation-card button{
+  margin-top:8px;
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  background:#2c73d2;
+  color:white;
+  font-size:13px;
+  cursor:pointer;
+}
+
+
+/* CUSTOM */
+
+.custom-donation{
+  margin-top:20px;
+}
+
+.custom-donation input{
+  padding:10px;
+  width:180px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  margin-right:8px;
+}
+
+.custom-donation button{
+  padding:10px 14px;
+  border:none;
+  border-radius:6px;
+  background:#2c73d2;
+  color:white;
+  cursor:pointer;
+}
+
+
+/* ---------- POPUP FIX ---------- */
+
+.qr-overlay{
+  position:fixed;
+  inset:0;
+
+  background:rgba(0,0,0,0.5);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:20px;
+
+  z-index:9999;
+}
+
+.qr-box{
+
+  width:100%;
+  max-width:350px;
+
+  background:white;
+  padding:25px;
+
+  border-radius:12px;
+  text-align:center;
+
+  position:relative;
+
+  animation:popup 0.25s ease;
+}
+
+.qr-box img{
+  width:180px;
+  margin:15px 0;
+}
+
+
+/* CLOSE BUTTON FIX */
+
+.close-btn{
+  position:absolute;
+  top:10px;
+  right:12px;
+
+  background:#f2f2f2;
+  border:none;
+
+  width:28px;
+  height:28px;
+
+  border-radius:50%;
+
+  cursor:pointer;
+  font-size:14px;
+}
+
+
+/* ANIMATION */
+
+@keyframes popup{
+  from{transform:scale(0.8);opacity:0;}
+  to{transform:scale(1);opacity:1;}
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width:480px){
+
+  .donation-hero h1{
+    font-size:22px;
+  }
+
+  .donation-cards{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .custom-donation input{
+    width:100%;
+    margin-bottom:10px;
+  }
+
+  .custom-donation button{
+    width:100%;
+  }
+
+}
