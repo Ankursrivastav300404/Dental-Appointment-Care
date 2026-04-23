@@ -26,7 +26,7 @@ function Signup() {
         form
       );
 
-      alert("Signup Successful ✅");
+      alert(res.data.message || "Signup Successful ✅");
 
       navigate("/login");
 
