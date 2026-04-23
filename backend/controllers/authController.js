@@ -11,6 +11,7 @@ exports.signup = async (req, res) => {
 
   const sql = "INSERT INTO users (name, email, password) VALUES (?, ?, ?)";
 
+  
   db.query(sql, [name, email, hashedPassword], (err, result) => {
 
     if (err) {
